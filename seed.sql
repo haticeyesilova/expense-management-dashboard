@@ -1,0 +1,16 @@
+INSERT INTO expenses (title, amount, category, spent_on) VALUES
+('Kira - Eylül', 15000.00, 'kira', '2026-09-01'),
+('Migros market', 1250.50, 'gida', '2026-09-14'),
+('Manav', 480.00, 'gida', '2026-09-10'),
+('Metro kart yükleme', 800.00, 'ulasim', '2026-09-05'),
+('Benzin', 2000.00, 'ulasim', '2026-09-12'),
+('Elektrik faturası', 950.75, 'faturalar', '2026-09-08'),
+('İnternet', 549.90, 'faturalar', '2026-09-02'),
+('Sinema', 700.00, 'eglence', '2026-09-13'),
+('Spotify', 99.99, 'eglence', '2026-09-03'),
+('Eczane', 620.00, 'saglik', '2026-09-11'),
+('Diş hekimi', 3000.00, 'saglik', '2026-09-06'),
+('Kırtasiye', 350.00, 'diger', '2026-09-09'),
+('Kira - Ağustos', 15000.00, 'kira', '2026-08-01'),
+('Migros market', 2100.00, 'gida', '2026-08-18'),
+('Benzin', 1800.00, 'ulasim', '2026-08-20');
